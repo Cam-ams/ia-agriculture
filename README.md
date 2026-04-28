@@ -177,4 +177,4 @@ GPT-4o-mini répond en JSON structuré avec :
 
 ---
 
-*Sup de Vinci — Bachelor 2 — 2025/2026*
+*Sup de Vinci — Bachelor 2 — 2025/2026*"# ia-agriculture" 
